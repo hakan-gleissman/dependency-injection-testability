@@ -7,7 +7,11 @@ public class KitchenRoom implements Room {
     public void enterRoom(User user, UI ui) {
         String input = ui.prompt("Vill du plocka upp ringen? Ja eller nej");
         if (input.equalsIgnoreCase("ja")) {
-            user.setRingFound(true);
+            String input2 = ui.prompt("Vill du hellre strunta i det?");
+            if (input2.equalsIgnoreCase("nej")) {
+                user.setRingFound(true);
+            }
+
         }
     }
 

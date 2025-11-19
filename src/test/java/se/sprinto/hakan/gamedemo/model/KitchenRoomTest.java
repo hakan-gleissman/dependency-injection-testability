@@ -1,6 +1,8 @@
 package se.sprinto.hakan.gamedemo.model;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
 import se.sprinto.hakan.gamedemo.view.FakeUI;
 import se.sprinto.hakan.gamedemo.view.UI;
 
@@ -22,7 +24,8 @@ class KitchenRoomTest {
         System.out.println("arrange()");
     }
 
-    @org.junit.jupiter.api.Test
+    @Test
+    @DisplayName("Test av metoden enterRoom och att användaren väljer ja och hittar ringen")
     void enterRoom() {
         //Act
         kitchenRoom.enterRoom(user, fakeUI);
